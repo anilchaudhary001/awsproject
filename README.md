@@ -126,13 +126,6 @@ This repository is a comprehensive guide and resource hub for preparing for the 
 Contributions are welcome! Feel free to submit pull requests, suggest improvements, or add new resources.
 
 ---
-
-## 📄 License
-
-This project is licensed under the MIT License.
-
----
-
 ## 💡 Final Note
 
 Consistency is key. Practice regularly, build real-world architectures, and focus on understanding *why* a service is used—not just *what* it does.
